@@ -1,0 +1,49 @@
+name: periodt
+description: "A PMS Tracker application."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0 # Saya ubah ke 3.0.0 agar lebih aman/kompatibel
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Firebase Dependencies ---
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  firebase_database: ^11.0.0 # Kita pakai Realtime Database
+
+  # --- UI & Utilities ---
+  provider: ^6.1.1
+  table_calendar: ^3.1.0
+  intl: ^0.19.0
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # --- Tools ---
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+
+# --- Konfigurasi Flutter ---
+flutter:
+  uses-material-design: true
+
+  # Pastikan file logo.png ada di folder 'assets/' project kamu
+  assets:
+    - assets/logo.png
+
+# --- Konfigurasi Icon Launcher (Aplikasi) ---
+# Bagian ini harus rata kiri (tidak boleh ada spasi di depannya)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/logo.png"

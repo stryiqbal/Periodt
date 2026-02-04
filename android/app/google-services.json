@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "13173690393",
+    "project_id": "periodt-3d921",
+    "storage_bucket": "periodt-3d921.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13173690393:android:6b6988b1372e7b0760da88",
+        "android_client_info": {
+          "package_name": "com.example.periodt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAL3LwcSqDdfsl7JXEbRGBg7k2_4ZJ2txs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
